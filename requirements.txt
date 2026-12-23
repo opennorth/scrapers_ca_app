@@ -48,7 +48,7 @@ et-xmlfile==1.1.0
     #   openpyxl
 gunicorn==23.0.0
     # via -r requirements.in
-idna==3.10
+idna==3.15
     # via
     #   -r scrapers/requirements.txt
     #   requests
