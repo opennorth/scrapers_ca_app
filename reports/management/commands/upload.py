@@ -123,7 +123,7 @@ class Command(BaseCommand):
                         first_name, last_name = None, person.name
 
                     # @see https://represent.opennorth.ca/api/#fields
-                    sources = list(person.sources.all())
+                    sources = sorted(person.sources.all(), key=lambda source: source.note)
                     row = [
                         remove_suffix_re.sub('', membership.post.label),  # District name
                         membership.role,  # Elected office

@@ -126,7 +126,7 @@ def represent(request, module_name):
             'extra': json.dumps(get_extra(person)),
         }
 
-        sources = list(person.sources.all())
+        sources = sorted(person.sources.all(), key=lambda source: source.note)
 
         # The first URL ought to be the most generic source.
         representative['source_url'] = sources[0].url
