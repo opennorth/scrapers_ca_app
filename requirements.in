@@ -5,4 +5,4 @@ dj-database-url
 dj-static
 gunicorn
 logutils
-psycopg2
+psycopg[binary]
