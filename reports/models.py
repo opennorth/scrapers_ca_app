@@ -1,3 +1,5 @@
+import re
+
 from django.core.serializers.json import DjangoJSONEncoder
 from django.db import models
 
@@ -25,6 +27,10 @@ class Report(models.Model):
 
     @property
     def exception_header(self):
+        # pupa's validation errors put the message first, and the invalid value last.
+        match = re.search(r'ScrapeValueError: validation of .+ failed: *\n\t(.+)', self.exception)
+        if match:
+            return match.group(1)
         return self.exception.strip().split('\n')[-1]
 
     @property
