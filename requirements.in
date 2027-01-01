@@ -1,8 +1,2 @@
-# @see https://devcenter.heroku.com/articles/getting-started-with-django#requirements-txt
--r scrapers/requirements.txt
-boto3
-dj-database-url
-dj-static
-gunicorn
-logutils
-psycopg[binary]
+-r requirements_base.txt
+psycopg[c]

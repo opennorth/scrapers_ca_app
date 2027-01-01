@@ -22,7 +22,7 @@ Set up the submodule and switch it to master:
 
 Install the requirements:
 
-    pip install -r requirements.txt
+    pip install -r requirements_dev.txt
 
 Create a database (`dropdb pupa` if it already exists):
 
