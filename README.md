@@ -55,8 +55,6 @@ Add configuration variables (replace `REPLACE`):
 
     heroku config:set PRODUCTION=1
     heroku config:set SSL_VERIFY=1
-    heroku config:set AWS_ACCESS_KEY_ID=REPLACE
-    heroku config:set AWS_SECRET_ACCESS_KEY=REPLACE
     heroku config:set DJANGO_SECRET_KEY=REPLACE
     heroku config:set DATABASE_URL=`heroku config:get REPLACE`
 
@@ -93,7 +91,6 @@ Setup the database (replace `DATABASE`):
 Add to the [Heroku Scheduler](https://scheduler.heroku.com/dashboard):
 
     python manage.py update
-    python manage.py upload
 
 ### Run scrapers
 

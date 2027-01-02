@@ -19,13 +19,6 @@ babel==2.16.0
     # via
     #   -r requirements_base.txt
     #   agate
-boto3==1.34.105
-    # via -r requirements_base.txt
-botocore==1.34.162
-    # via
-    #   -r requirements_base.txt
-    #   boto3
-    #   s3transfer
 certifi==2024.8.30
     # via
     #   -r requirements_base.txt
@@ -63,11 +56,6 @@ isodate==0.6.1
     # via
     #   -r requirements_base.txt
     #   agate
-jmespath==1.0.1
-    # via
-    #   -r requirements_base.txt
-    #   boto3
-    #   botocore
 jsonschema==4.26.0
     # via
     #   -r requirements_base.txt
@@ -121,10 +109,6 @@ pyparsing==3.2.1
     # via
     #   -r requirements_base.txt
     #   cloudscraper
-python-dateutil==2.9.0.post0
-    # via
-    #   -r requirements_base.txt
-    #   botocore
 python-slugify==8.0.4
     # via
     #   -r requirements_base.txt
@@ -159,10 +143,6 @@ rpds-py==0.30.0
     #   -r requirements_base.txt
     #   jsonschema
     #   referencing
-s3transfer==0.10.2
-    # via
-    #   -r requirements_base.txt
-    #   boto3
 scrapelib==2.4.1
     # via
     #   -r requirements_base.txt
@@ -171,7 +151,6 @@ six==1.16.0
     # via
     #   -r requirements_base.txt
     #   isodate
-    #   python-dateutil
 sqlparse==0.6.1
     # via
     #   -r requirements_base.txt
@@ -189,7 +168,6 @@ unidecode==0.4.14
 urllib3==2.7.0
     # via
     #   -r requirements_base.txt
-    #   botocore
     #   requests
     #   scrapelib
 xlrd==2.0.1

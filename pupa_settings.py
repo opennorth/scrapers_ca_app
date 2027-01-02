@@ -28,8 +28,5 @@ LOGGING = {
         'requests': {
             'handlers': ['default'], 'level': 'WARN', 'propagate': False
         },
-        'boto3': {
-            'handlers': ['default'], 'level': 'WARN', 'propagate': False
-        },
     },
 }
